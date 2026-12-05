@@ -1,42 +1,67 @@
-# Hi, I'm Jagriti 👋
+<!-- Profile README for Jagritithandel -->
 
-### BCA Student | Aspiring AI/ML Engineer
+<h1 align="center">Hi, I'm Jagriti 👋</h1>
 
-I'm a BCA student interested in Artificial Intelligence, Machine Learning, and Software Development. I enjoy learning programming, solving problems, and building practical projects to strengthen my technical skills.
+<h3 align="center">BCA Student | Aspiring Python Backend Developer | Exploring AI/ML</h3>
 
-- 🌱 Currently learning Python and exploring AI/ML.
-- 💻 Building beginner-friendly projects using Python.
-- 🧠 Interested in Machine Learning, Generative AI, and Data Analysis.
-- 🎯 Goal: To grow as an AI/ML Engineer and gain practical industry experience.
-- 🤝 Open to relevant internships and learning opportunities.
-
-## 🛠️ Technical Skills
-
-**Programming:** Python, C, C++, Java  
-**Web Development:** HTML, CSS, JavaScript  
-**Tools:** Git, GitHub, VS Code  
-**AI Tools:** ChatGPT and other Generative AI tools  
-
-*Currently expanding my knowledge of data analysis, SQL, and Machine Learning.*
-
-## 🚀 Featured Projects
-
-- [Student Performance Analyzer](https://github.com/Jagritithandel/Student-Performance-Analyzer) — Analyzes student marks and calculates performance statistics.
-- [Mini Dataset Analyzer](https://github.com/Jagritithandel/Mini-Dataset-analyser) — A beginner project focused on analyzing sample data.
-- [Weather Data Analyzer](https://github.com/Jagritithandel/Whether-Data-Analyzer) — Works with weather records to identify temperature insights.
-- [Number Guessing Game](https://github.com/Jagritithandel/num-guessing) — A Python command-line game with difficulty levels.
-
-## 📚 Current Learning Goals
-
-- Strengthen Python programming and problem-solving.
-- Learn SQL and data analysis.
-- Build practical Machine Learning projects.
-- Improve software development and GitHub collaboration skills.
-
-## 📫 Connect With Me
-
-- GitHub: [@Jagritithandel](https://github.com/Jagritithandel)
+<p align="center">
+  I enjoy building practical applications, learning how software works behind the scenes, and turning concepts into working projects.
+</p>
 
 ---
 
-*Learning consistently, building projects, and growing one step at a time.*
+## 👩‍💻 About Me
+
+- 🎓 BCA student focused on software development and problem-solving.
+- 🐍 Building a strong foundation in **Python** and object-oriented programming.
+- ⚙️ Working toward **Python Backend Development**, with an interest in APIs, databases, and reliable application design.
+- 🤖 Exploring **Artificial Intelligence and Machine Learning** as complementary skills.
+- 🌱 Continuously learning through hands-on projects and improving my development workflow.
+- 🤝 Open to internships, collaboration, and opportunities to learn from real-world development.
+
+## 🧰 Technical Skills
+
+**Programming Languages**
+- Python
+- C, C++
+- Java
+
+**Web Fundamentals**
+- HTML, CSS, JavaScript
+
+**Tools**
+- Git, GitHub
+- Visual Studio Code
+
+**Currently Learning**
+- Python OOP and application structure
+- SQL and PostgreSQL
+- Backend development, REST APIs, and FastAPI
+- Data analysis and Machine Learning fundamentals
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [Expense Analyzer](https://github.com/Jagritithandel/Expenses_Analyzer) | Records multiple expenses and calculates totals and the highest expense. | Python |
+| [Student Performance Analyzer](https://github.com/Jagritithandel/Student-Performance-Analyzer) | Calculates total, average, highest and lowest marks, and pass/fail result. | Python |
+| [Mini Dataset Analyzer](https://github.com/Jagritithandel/Mini-Dataset-analyser) | Explores a numerical dataset with sorting, statistics, searching, and unique values. | Python |
+| [Weather Data Analyzer](https://github.com/Jagritithandel/Whether-Data-Analyzer) | Analyzes city weather records and identifies temperature insights. | Python |
+| [ATM Simulator](https://github.com/Jagritithandel/ATM) | Simulates basic ATM operations such as balance checks, deposits, and withdrawals. | Python |
+
+## 🎯 Current Focus
+
+1. Strengthening Python, OOP, and problem-solving.
+2. Building structured applications with clean, maintainable code.
+3. Learning SQL, PostgreSQL, and backend API development.
+4. Developing practical projects and gradually exploring AI/ML workflows.
+
+## 📫 Connect
+
+- **GitHub:** [@Jagritithandel](https://github.com/Jagritithandel)
+
+---
+
+<p align="center">
+  <i>Learning by building. Improving with every project.</i>
+</p>
